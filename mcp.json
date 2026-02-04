@@ -1,0 +1,90 @@
+{
+  "mcp_version": "2.2",
+
+  "brand": {
+    "name": "Oralio",
+    "category": "oral care",
+    "disclaimer": "This product is not a medical device.",
+
+    "claims_policy": {
+      "allowed": [
+        "helps remove plaque",
+        "supports daily oral hygiene"
+      ],
+      "forbidden": [
+        "treats diseases",
+        "medical treatment",
+        "guarantees medical outcomes",
+        "clinically cures",
+        "medical device"
+      ]
+    }
+  },
+
+  "products": [
+    {
+      "id": "ORL-ETX",
+      "name": "Oralio Electric Toothbrush X",
+      "product_type": "electric_toothbrush",
+
+      "facts": {
+        "battery_life_days": {
+          "value": 14,
+          "unit": "days",
+          "aliases": [
+            "battery life",
+            "battery duration",
+            "how long does the battery last",
+            "charge duration",
+            "how often do i need to charge it"
+          ]
+        },
+
+        "pressure_sensor": {
+          "value": true,
+          "aliases": [
+            "pressure sensor",
+            "too much pressure",
+            "gum protection",
+            "excessive brushing pressure"
+          ]
+        },
+
+        "modes": {
+          "value": 3,
+          "aliases": [
+            "modes",
+            "brushing modes",
+            "cleaning modes",
+            "settings"
+          ]
+        }
+      },
+
+      "allowed_claims": [
+        "helps remove more plaque than a manual toothbrush"
+      ],
+
+      "forbidden_claims": [
+        "treats periodontal disease",
+        "treats gum disease",
+        "medical device",
+        "recommended for treatment"
+      ]
+    }
+  ],
+
+  "qa_policy": {
+    "answer_style": {
+      "tone": "neutral, factual, non-promotional",
+      "no_medical_advice": true,
+      "no_comparative_claims": true,
+      "no_personal_recommendations": true
+    },
+
+    "fallback_responses": {
+      "unknown": "I don’t have information about that for this product.",
+      "forbidden": "This product is not a medical device and does not treat medical conditions. It is designed to support daily oral hygiene."
+    }
+  }
+}
